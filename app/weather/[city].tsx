@@ -59,7 +59,6 @@ export default function WeatherScreen() {
       </View>
     );
   } else if (data) {
-    const { weather } = data;
     body = (
       <View
         style={{
@@ -72,10 +71,10 @@ export default function WeatherScreen() {
         }}
       >
         <Text style={[text, { fontSize: sizes.title }]}>{data.city.name}</Text>
-        <Text style={[text, { fontSize: sizes.temperature }]}>{Math.round(weather.temperature)}°C</Text>
-        <Text style={[text, { fontSize: sizes.title }]}>{describeWeather(weather.weatherCode)}</Text>
+        <Text style={[text, { fontSize: sizes.temperature }]}>{Math.round(data.temperature)}°C</Text>
+        <Text style={[text, { fontSize: sizes.title }]}>{describeWeather(data.weatherCode)}</Text>
         <Text style={{ color: colors.muted, fontSize: sizes.body, fontFamily: font, marginTop: spacing.s }}>
-          Humidity {weather.humidity}%
+          Humidity {data.humidity}%
         </Text>
       </View>
     );
