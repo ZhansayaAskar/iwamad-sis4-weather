@@ -28,7 +28,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "test": "vitest run",
-    "export:web": "npx expo export -p web --output-dir docs && cp docs/index.html docs/404.html"
+    "export:web": "npx expo export -p web --output-dir docs && cp docs/index.html docs/404.html && touch docs/.nojekyll"
   },
   "private": true
 }
